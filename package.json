@@ -22,7 +22,7 @@
   "dependencies": {
     "closure-compiler": "0.2.12",
     "glob": "7.1.1",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "semver": "7.7.3",
     "uglify-js": "2.7.5"
   },
